@@ -15,11 +15,13 @@ name=$1
 if [ -z "$name" ]; then
 echo "Erreur : indiquez un nom de projet."
 echo "Utilisation : ./newproject.sh <nom-du-projet>"
-exit1
+exit 1
 fi 
 if [ -d "$name" ]; then 
 echo "Erreur : le dossier $name existe déjà."
-exit1 fi
+exit 1 
+fi
+
 
 
 
