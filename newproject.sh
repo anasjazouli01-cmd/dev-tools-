@@ -23,7 +23,7 @@ echo "Project $name créé."
 
 
 mkdir "$name" 
-for folder in frontend backend docs; do
+for folder in frontend backend docs database; do
 mkdir "$name/$folder" 
 touch "$name/$folder/.gitkeep" 
 echo " créé : $name/$folder"
@@ -41,8 +41,6 @@ git commit -q -m "Premier commit"
 
 echo "Projet $name créé, avec Git prêt."
 
-for folder in frontend backend docs database; do
-mkdir -p "$PROJECT/$dossier"
-done 
+ 
 
 
