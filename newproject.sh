@@ -33,5 +33,12 @@ echo "# $name" > "$name/README.md"
 echo "node_modules/" > "$name/.gitignore" 
 echo ".env" >> "$names/.gitignore"
 
+# démarrer un dépôt Git dans le nouveau projet
+cd "$name" 
+git init -q
+git add .
+git commit -q -m "Premier commit" 
+
+echo "Projet $name créé, avec Git prêt."
 
 
