@@ -31,7 +31,7 @@ done
 
 echo "# $name" > "$name/README.md"
 echo "node_modules/" > "$name/.gitignore" 
-echo ".env" >> "$names/.gitignore"
+echo ".env" >> "$name/.gitignore"
 
 # démarrer un dépôt Git dans le nouveau projet
 cd "$name" 
@@ -41,5 +41,5 @@ git commit -q -m "Premier commit"
 
 echo "Projet $name créé, avec Git prêt."
 
+for folder in frontend backend docs database; do
 
-# A FAIRE : ajouter un dossier database
