@@ -42,3 +42,4 @@ git commit -q -m "Premier commit"
 echo "Projet $name créé, avec Git prêt."
 
 
+# A FAIRE : ajouter un dossier database
