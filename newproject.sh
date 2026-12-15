@@ -22,7 +22,7 @@ echo "# $name" > "$name/README.md"
 echo "Project $name créé."
 
 
-mkdir ""$name" 
+mkdir "$name" 
 for folder in frontend backend docs; do
 mkdir "$name/$folder" 
 touch "$name/$folder/.gitkeep" 
@@ -32,5 +32,6 @@ done
 echo "# $name" > "$name/README.md"
 echo "node_modules/" > "$name/.gitignore" 
 echo ".env" >> "$names/.gitignore"
+
 
 
