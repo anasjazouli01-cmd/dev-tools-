@@ -42,4 +42,7 @@ git commit -q -m "Premier commit"
 echo "Projet $name créé, avec Git prêt."
 
 for folder in frontend backend docs database; do
+mkdir -p "$PROJECT/$dossier"
+done 
+
 
